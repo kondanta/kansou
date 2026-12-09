@@ -1,5 +1,37 @@
 # Changelog
 
+## [1.12.0](https://github.com/kondanta/kansou/compare/v1.11.0...v1.12.0) (2026-12-09)
+
+
+### Features
+
+* add mutation tests ([#193](https://github.com/kondanta/kansou/issues/193)) ([be12320](https://github.com/kondanta/kansou/commit/be123200c53006013fd0f38e07260517a73bf480))
+* add proper readiness check ([#192](https://github.com/kondanta/kansou/issues/192)) ([874359e](https://github.com/kondanta/kansou/commit/874359edc83260ceba12b5e2c1e3b9ea7ce5f2d0))
+* **container:** update image alpine ( 3.24 → 3.25 ) ([#200](https://github.com/kondanta/kansou/issues/200)) ([3e27a30](https://github.com/kondanta/kansou/commit/3e27a30a43ba70c7c077af2cf995b5ce80814f6d))
+* **deps:** update dependency golangci-lint ( 2.15.0 → 2.16.0 ) ([#204](https://github.com/kondanta/kansou/issues/204)) ([68f5bfd](https://github.com/kondanta/kansou/commit/68f5bfdb6c1ee1e0bdf8b213404088b88b2d740c))
+* **deps:** update dependency zizmor ( 1.31.1 → 1.32.0 ) ([#185](https://github.com/kondanta/kansou/issues/185)) ([d388ea7](https://github.com/kondanta/kansou/commit/d388ea79b443270f67cf8dd44b021e0830bab565))
+* **deps:** update dependency zizmor ( 1.32.0 → 1.33.1 ) ([#198](https://github.com/kondanta/kansou/issues/198)) ([a3a1cdf](https://github.com/kondanta/kansou/commit/a3a1cdf3fe1e670bdf1b5fc55c665609d18754af))
+* **deps:** update module github.com/jackc/pgx/v5 ( v5.12.0 → v5.13.0 ) ([120d326](https://github.com/kondanta/kansou/commit/120d32615f85957ad00f33dd2b776dec5035d844))
+* **deps:** update module github.com/testcontainers/testcontainers-go/modules/postgres ( v0.44.0 → v0.45.0 ) ([#187](https://github.com/kondanta/kansou/issues/187)) ([d51d3ba](https://github.com/kondanta/kansou/commit/d51d3ba12dce9dd89e0ba528d6c6940865c2a229))
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.6.0 → v0.7.0 ) ([#199](https://github.com/kondanta/kansou/issues/199)) ([1bc124a](https://github.com/kondanta/kansou/commit/1bc124a1118be5b2a7c5e8053c356e7f732d96e1))
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.7.0 → v0.8.0 ) ([#201](https://github.com/kondanta/kansou/issues/201)) ([5bdf773](https://github.com/kondanta/kansou/commit/5bdf773fdcd7e08aec5e1ad13e2f8ff3050c0682))
+* **deps:** update module go.opentelemetry.io/otel/trace ( v1.44.0 → v1.47.0 ) [security] ([#195](https://github.com/kondanta/kansou/issues/195)) ([5ed7053](https://github.com/kondanta/kansou/commit/5ed70535f07aa099581ebceed2e95c0140b0200d))
+
+
+### Bug Fixes
+
+* **container:** update image golang ( 1.27.3 → 1.27.4 ) ([#188](https://github.com/kondanta/kansou/issues/188)) ([a193428](https://github.com/kondanta/kansou/commit/a1934283786e10f01f45d0b93f4473e38835f9ac))
+* **container:** update image golang ( 1.27.4 → 1.27.5 ) ([#202](https://github.com/kondanta/kansou/issues/202)) ([7429348](https://github.com/kondanta/kansou/commit/74293484bd3b94ab9636e44825c4be53ee8d5f77))
+* **deps:** update dependency go ( 1.27.3 → 1.27.4 ) ([#189](https://github.com/kondanta/kansou/issues/189)) ([58719f6](https://github.com/kondanta/kansou/commit/58719f637dcf5de31082a33937ce49797317d07e))
+* **deps:** update dependency go ( 1.27.4 → 1.27.5 ) ([#203](https://github.com/kondanta/kansou/issues/203)) ([c92832d](https://github.com/kondanta/kansou/commit/c92832d930d4ea3c88139b0221912287171b5ece))
+
+
+### Miscellaneous Chores
+
+* **config:** migrate config .renovaterc.json5 ([#190](https://github.com/kondanta/kansou/issues/190)) ([98b5400](https://github.com/kondanta/kansou/commit/98b54000c6af49d801a84bb927b7ba8c78d408bd))
+* go mod tidy ([69e2b9c](https://github.com/kondanta/kansou/commit/69e2b9ce3efff4a9aabd36f8313e92a82edeec72))
+* upgrade dependencies ([#197](https://github.com/kondanta/kansou/issues/197)) ([3617179](https://github.com/kondanta/kansou/commit/361717914dbc6e1903c2462f58eea68e4d9278ec))
+
 ## [1.11.0](https://github.com/kondanta/kansou/compare/v1.10.2...v1.11.0) (2026-10-31)
 
 
