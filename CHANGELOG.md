@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.13.0](https://github.com/kondanta/kansou/compare/v1.12.0...v1.13.0) (2026-12-24)
+
+
+### Features
+
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.9.2 → v0.10.0 ) ([#209](https://github.com/kondanta/kansou/issues/209)) ([06884e3](https://github.com/kondanta/kansou/commit/06884e3e140f5ea54004184a0574651f8b31c64a))
+
+
+### Bug Fixes
+
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.10.0 → v0.10.1 ) ([#211](https://github.com/kondanta/kansou/issues/211)) ([579237d](https://github.com/kondanta/kansou/commit/579237df47f9b2562808d03b368d35c72a77d4e6))
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.10.1 → v0.10.2 ) ([#212](https://github.com/kondanta/kansou/issues/212)) ([a60feb4](https://github.com/kondanta/kansou/commit/a60feb490eb73ab1a56010542094fe0fa01c5e32))
+
 ## [1.12.0](https://github.com/kondanta/kansou/compare/v1.11.0...v1.12.0) (2026-12-21)
 
 
