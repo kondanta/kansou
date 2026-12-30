@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.13.0](https://github.com/kondanta/kansou/compare/v1.12.0...v1.13.0) (2026-12-30)
+
+
+### Features
+
+* **deps:** update dependency zizmor ( 1.33.1 → 1.34.0 ) ([#214](https://github.com/kondanta/kansou/issues/214)) ([6950eda](https://github.com/kondanta/kansou/commit/6950edacc1aed70dc60b135ab5f8323abf3a1e6d))
+* **deps:** update module github.com/jackc/pgx/v5 ( v5.13.0 → v5.14.1 ) ([#213](https://github.com/kondanta/kansou/issues/213)) ([7faa9a5](https://github.com/kondanta/kansou/commit/7faa9a559bb8d92eaaf2c340f63ec13442381d2f))
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.9.2 → v0.10.0 ) ([#209](https://github.com/kondanta/kansou/issues/209)) ([06884e3](https://github.com/kondanta/kansou/commit/06884e3e140f5ea54004184a0574651f8b31c64a))
+
+
+### Bug Fixes
+
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.10.0 → v0.10.1 ) ([#211](https://github.com/kondanta/kansou/issues/211)) ([579237d](https://github.com/kondanta/kansou/commit/579237df47f9b2562808d03b368d35c72a77d4e6))
+* **deps:** update module go:github.com/go-gremlins/gremlins/cmd/gremlins ( 0.10.1 → v0.10.2 ) ([#212](https://github.com/kondanta/kansou/issues/212)) ([a60feb4](https://github.com/kondanta/kansou/commit/a60feb490eb73ab1a56010542094fe0fa01c5e32))
+
 ## [1.12.0](https://github.com/kondanta/kansou/compare/v1.11.0...v1.12.0) (2026-12-21)
 
 
